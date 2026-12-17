@@ -1,0 +1,22 @@
+[project]
+name = "projet-etl-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ibrahimadieng997-boop", email = "ibrahimadieng997@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "apache-airflow>=3.4.1",
+    "dotenv>=0.9.9",
+    "pandas>=3.1.2",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+projet-etl-pipeline = "projet_etl_pipeline:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
